@@ -1,0 +1,6 @@
+{
+  "name": "Englify",
+  "description": "Englify is a premium ESL E-Classroom platform for English teachers and students worldwide, featuring live classes, AI feedback, and progress tracking.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["Live Classes", "AI Feedback", "Course Management"]
+}
